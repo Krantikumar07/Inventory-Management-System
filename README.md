@@ -3,7 +3,7 @@
 > **Desktop inventory tracking application using Python Tkinter and SQL to manage stock items, quantities, updates, and availability records.**
 
 ## 🖼️ Project Preview
-![Inventory Management System Preview](project-preview.png)
+![Inventory Management System Preview](Inventory-Management-System.png)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Manual stock tracking makes it hard to keep item quantities accurate, check availability quickly, and maintain clean audit records.
