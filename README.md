@@ -25,8 +25,9 @@
 3. **Structured Data Integrity:** Replaces ad-hoc spreadsheets with structured SQL storage.
 
 ## 📁 Repository Structure
-```text
-Inventory-Management-System/
-├── inventory_management.py
-├── project-preview.png
-└── README.md
+```textInventory-Management-System/
+│
+├── .gitignore
+├── Inventory-Management-System.png
+├── README.md
+└── inventory_management.py
